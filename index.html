@@ -4,89 +4,130 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
+  <meta name="theme-color" content="#F8F5F0">
+  <meta name="description" content="MUA KILE — Professional Makeup Artist. Beauty, That Tells Your Story.">
   <title>MUA KILE | Beauty & Makeup Artistry</title>
 
-  <meta name="description"
-    content="Professional Makeup Artist — menghadirkan makeup yang personal, elegan, dan menonjolkan kecantikan alami untuk setiap momen istimewa.">
-
-  <!-- WhatsApp Open Graph Preview -->
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="MUA KILE">
-  <meta property="og:title"
-    content="MUA KILE | Beauty & Makeup Artistry">
-  <meta property="og:description"
-    content="Professional Makeup Artist — menghadirkan makeup yang personal, elegan, dan menonjolkan kecantikan alami untuk setiap momen istimewa.">
-
-  <meta property="og:url"
-    content="GANTI_DENGAN_URL_HALAMAN_INI">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 
   <style>
-    body {
+    * {
+      box-sizing: border-box;
       margin: 0;
+      padding: 0;
+    }
+
+    body {
       min-height: 100vh;
+      background: #F8F5F0;
+      color: #302722;
+      font-family: 'DM Sans', sans-serif;
       display: flex;
       align-items: center;
       justify-content: center;
-      background: #F8F5F0;
-      color: #49382D;
-      font-family: Arial, sans-serif;
-      text-align: center;
-      padding: 24px;
-      box-sizing: border-box;
+      padding: 30px 22px;
     }
 
-    .content {
-      max-width: 480px;
+    main {
+      width: 100%;
+      max-width: 650px;
+      text-align: center;
+    }
+
+    .brand {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 19px;
+      letter-spacing: 7px;
+      margin-bottom: 75px;
+    }
+
+    .eyebrow {
+      font-size: 10px;
+      letter-spacing: 4px;
+      color: #9A8066;
+      margin-bottom: 25px;
     }
 
     h1 {
-      font-family: Georgia, serif;
-      letter-spacing: 2px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(48px, 10vw, 76px);
+      font-weight: 400;
+      line-height: 0.98;
+      margin-bottom: 25px;
     }
 
-    p {
-      line-height: 1.8;
-      color: #79695C;
+    .description {
+      font-size: 12px;
+      line-height: 2;
+      color: #796D64;
+      max-width: 390px;
+      margin: 0 auto 38px;
     }
 
-    a {
-      display: inline-block;
-      margin-top: 20px;
-      padding: 14px 26px;
-      background: #49382D;
-      color: white;
+    .enter {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 210px;
+      padding: 17px 28px;
+      border: 1px solid #B39A7A;
+      color: #302722;
       text-decoration: none;
-      border-radius: 4px;
+      font-size: 10px;
+      letter-spacing: 2px;
+      transition: .25s ease;
+    }
+
+    .enter:hover {
+      background: #302722;
+      border-color: #302722;
+      color: #fff;
+    }
+
+    footer {
+      margin-top: 85px;
+      font-size: 9px;
+      letter-spacing: 2px;
+      color: #A4978B;
+    }
+
+    @media(max-width: 480px) {
+      .brand {
+        margin-bottom: 65px;
+      }
+
+      footer {
+        margin-top: 75px;
+      }
     }
   </style>
 </head>
 
 <body>
-  <main class="content">
-    <h1>MUA KILE</h1>
-    <p>BEAUTY · MAKEUP ARTISTRY</p>
+  <main>
+    <div class="brand">MUA KILE</div>
 
-    <p>
+    <div class="eyebrow">BEAUTY & MAKEUP ARTISTRY</div>
+
+    <h1>Beauty, That<br>Tells Your Story</h1>
+
+    <p class="description">
       Professional Makeup Artist — menghadirkan makeup
       yang personal, elegan, dan menonjolkan kecantikan
       alami untuk setiap momen istimewa.
     </p>
 
-    <a href="GANTI_DENGAN_URL_WEB_APP_KAMU">
-      Kunjungi Website MUA KILE
+    <a class="enter"
+       href="https://script.google.com/macros/s/AKfycbwiQHgq4HIKhxhjZj8uJwtcKTghoKSMEFCAwdC4AYFP1adbGhlSMR9tYa2pAFooUfOTyw/exec"
+       target="_top">
+      ENTER WEBSITE &nbsp; ↗
     </a>
-  </main>
 
-  <script>
-    // Pengunjung diarahkan ke website utama.
-    // Crawler preview umumnya membaca metadata HTML,
-    // bukan menjalankan JavaScript.
-    setTimeout(function() {
-      window.location.replace(
-        "GANTI_DENGAN_URL_WEB_APP_KAMU"
-      );
-    }, 5000);
-  </script>
+    <footer>
+      MUA KILE · MAKEUP ARTIST · BEAUTY · CONFIDENCE
+    </footer>
+  </main>
 </body>
 </html>
